@@ -31,3 +31,14 @@ https://raw.githubusercontent.com/Chipism/team-epg/guide/atlanta-locals.xml
 Full channel list: [CHANNELS.md](CHANNELS.md).
 
 It is rebuilt twice a day by `.github/workflows/atlanta-locals.yml` using `atlanta_locals.py`, and published as a single commit on the `guide` branch so the repo doesn't fill up with history. Channel ids look like `WSBDT.atl`, and display names look like `WSB 2.1 ABC`.
+
+## Cable sports channels
+
+A third guide covers 24 cable sports channels from Gracenote's DirecTV Atlanta lineup: ESPN, ESPN2, ESPNU, ESPNews, SEC Network, ACC Network, FS1, FS2, NFL Network, NFL RedZone, NBA TV, MLB Network, Golf Channel, Tennis Channel, CBS Sports Network, Big Ten Network, NBC Sports Network, TNT, TBS, truTV, USA Network, FanDuel Sports Network South and Southeast, and BravesVision. It covers about 5 days ahead and includes channel logos. Channel ids look like `ESPN.us` and `ESPN2.us`.
+
+```
+https://raw.githubusercontent.com/Chipism/team-epg/guide/sports-cable.xml.gz
+https://raw.githubusercontent.com/Chipism/team-epg/guide/sports-cable.xml
+```
+
+It is rebuilt twice a day by the same workflow as the Atlanta locals guide (`atlanta-locals.yml`, using `sports_cable.py`).

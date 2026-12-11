@@ -1,4 +1,4 @@
-name: Build Atlanta locals guide
+name: Build Atlanta locals and sports cable guides
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: atlanta-locals
+  group: guide-publish
   cancel-in-progress: false
 
 jobs:
@@ -20,19 +20,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build guide
+      - name: Build Atlanta locals guide
         run: |
           mkdir -p out
           python atlanta_locals.py out
-          python -c "import xml.etree.ElementTree as ET; r=ET.parse('out/atlanta-locals.xml').getroot(); print(len(r.findall('channel')), 'channels', len(r.findall('programme')), 'programmes')"
+      - name: Build sports cable guide
+        run: python sports_cable.py out
+      - name: Validate XML
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          for f in ("out/atlanta-locals.xml", "out/sports-cable.xml"):
+              r = ET.parse(f).getroot()
+              print(f, len(r.findall("channel")), "channels", len(r.findall("programme")), "programmes")
+          PY
       - name: Publish to the guide branch (single commit, history is not kept)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd out
-          git init -q -b guide
+          git clone -q --depth 1 -b guide "https://github.com/${{ github.repository }}.git" pub || { mkdir pub && git -C pub init -q -b guide; }
+          cp out/atlanta-locals.xml out/atlanta-locals.xml.gz out/sports-cable.xml out/sports-cable.xml.gz pub/
+          cd pub
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add atlanta-locals.xml atlanta-locals.xml.gz
-          git commit -q -m "Atlanta locals guide $(date -u +%Y-%m-%dT%H:%MZ)"
+          git add atlanta-locals.xml atlanta-locals.xml.gz sports-cable.xml sports-cable.xml.gz
+          git commit -q -m "Atlanta locals and sports cable guides $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" guide
