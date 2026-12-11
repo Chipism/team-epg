@@ -28,4 +28,6 @@ https://raw.githubusercontent.com/Chipism/team-epg/guide/atlanta-locals.xml.gz
 https://raw.githubusercontent.com/Chipism/team-epg/guide/atlanta-locals.xml
 ```
 
+Full channel list: [CHANNELS.md](CHANNELS.md).
+
 It is rebuilt twice a day by `.github/workflows/atlanta-locals.yml` using `atlanta_locals.py`, and published as a single commit on the `guide` branch so the repo doesn't fill up with history. Channel ids look like `WSBDT.atl`, and display names look like `WSB 2.1 ABC`.
