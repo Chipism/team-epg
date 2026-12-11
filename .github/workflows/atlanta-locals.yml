@@ -1,0 +1,38 @@
+name: Build Atlanta locals guide
+
+on:
+  schedule:
+    - cron: "20 9,21 * * *"   # twice a day: 4:20 AM / 4:20 PM Eastern (standard time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlanta-locals
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build guide
+        run: |
+          mkdir -p out
+          python atlanta_locals.py out
+          python -c "import xml.etree.ElementTree as ET; r=ET.parse('out/atlanta-locals.xml').getroot(); print(len(r.findall('channel')), 'channels', len(r.findall('programme')), 'programmes')"
+      - name: Publish to the guide branch (single commit, history is not kept)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b guide
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add atlanta-locals.xml atlanta-locals.xml.gz
+          git commit -q -m "Atlanta locals guide $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" guide
