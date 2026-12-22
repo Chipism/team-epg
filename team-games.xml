@@ -2,9 +2,7 @@
 <tv generator-info-name="team-epg">
 <channel id="hawks.games"><display-name>Atlanta Hawks</display-name></channel>
 <channel id="braves.games"><display-name>Atlanta Braves</display-name></channel>
-<programme start="20261220212919 +0000" stop="20261221000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
-<programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="hawks.games"><title>Oklahoma City Thunder at Hawks</title><desc>On TV: KSBI, NBA League Pass, Thunder App</desc><category>Sports</category></programme>
-<programme start="20261221023000 +0000" stop="20261221050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
+<programme start="20261221033934 +0000" stop="20261221050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20261221050000 +0000" stop="20261222050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20261222050000 +0000" stop="20261223050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20261223050000 +0000" stop="20261224000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
@@ -45,7 +43,8 @@
 <programme start="20270109050000 +0000" stop="20270110050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270110050000 +0000" stop="20270110200000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270110200000 +0000" stop="20270110223000 +0000" channel="hawks.games"><title>San Antonio Spurs at Hawks</title><desc>On TV: DAZN SAS</desc><category>Sports</category></programme>
-<programme start="20261220212920 +0000" stop="20261221050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
+<programme start="20270110223000 +0000" stop="20270111033934 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
+<programme start="20261221033935 +0000" stop="20261221050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261221050000 +0000" stop="20261222050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261222050000 +0000" stop="20261223050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261223050000 +0000" stop="20261224050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
@@ -66,5 +65,5 @@
 <programme start="20270107050000 +0000" stop="20270108050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20270108050000 +0000" stop="20270109050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20270109050000 +0000" stop="20270110050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
-<programme start="20270110050000 +0000" stop="20270110212920 +0000" channel="braves.games"><title>No Braves game</title></programme>
+<programme start="20270110050000 +0000" stop="20270111033935 +0000" channel="braves.games"><title>No Braves game</title></programme>
 </tv>
