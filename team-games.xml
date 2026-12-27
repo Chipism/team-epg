@@ -2,7 +2,7 @@
 <tv generator-info-name="team-epg">
 <channel id="hawks.games"><display-name>Atlanta Hawks</display-name></channel>
 <channel id="braves.games"><display-name>Atlanta Braves</display-name></channel>
-<programme start="20261225212325 +0000" stop="20261226050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
+<programme start="20261226033928 +0000" stop="20261226050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20261226050000 +0000" stop="20261226203000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20261226203000 +0000" stop="20261226230000 +0000" channel="hawks.games"><title>Charlotte Hornets at Hawks</title><desc>On TV: NBA League Pass</desc><category>Sports</category></programme>
 <programme start="20261226230000 +0000" stop="20261227050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
@@ -23,10 +23,10 @@
 <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270103050000 +0000" stop="20270104050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270104050000 +0000" stop="20270105000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
-<programme start="20270105000000 +0000" stop="20270105023000 +0000" channel="hawks.games"><title>Hawks at Philadelphia 76ers</title><desc>Game</desc><category>Sports</category></programme>
+<programme start="20270105000000 +0000" stop="20270105023000 +0000" channel="hawks.games"><title>Hawks at Philadelphia 76ers</title><desc>On TV: NBA League Pass</desc><category>Sports</category></programme>
 <programme start="20270105023000 +0000" stop="20270105050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270105050000 +0000" stop="20270106000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
-<programme start="20270106000000 +0000" stop="20270106023000 +0000" channel="hawks.games"><title>Hawks at Charlotte Hornets</title><desc>Game</desc><category>Sports</category></programme>
+<programme start="20270106000000 +0000" stop="20270106023000 +0000" channel="hawks.games"><title>Hawks at Charlotte Hornets</title><desc>On TV: NBA League Pass</desc><category>Sports</category></programme>
 <programme start="20270106023000 +0000" stop="20270106050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270106050000 +0000" stop="20270107050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270107050000 +0000" stop="20270108000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
@@ -45,8 +45,10 @@
 <programme start="20270114000000 +0000" stop="20270114023000 +0000" channel="hawks.games"><title>Cleveland Cavaliers at Hawks</title><desc>On TV: DAZN CLE</desc><category>Sports</category></programme>
 <programme start="20270114023000 +0000" stop="20270114050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
 <programme start="20270114050000 +0000" stop="20270115050000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
-<programme start="20270115050000 +0000" stop="20270115212325 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
-<programme start="20261225212326 +0000" stop="20261226050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
+<programme start="20270115050000 +0000" stop="20270116000000 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
+<programme start="20270116000000 +0000" stop="20270116023000 +0000" channel="hawks.games"><title>Golden State Warriors at Hawks</title><desc>Game</desc><category>Sports</category></programme>
+<programme start="20270116023000 +0000" stop="20270116033928 +0000" channel="hawks.games"><title>No Hawks game</title></programme>
+<programme start="20261226033928 +0000" stop="20261226050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261226050000 +0000" stop="20261227050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261227050000 +0000" stop="20261228050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20261228050000 +0000" stop="20261229050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
@@ -67,5 +69,5 @@
 <programme start="20270112050000 +0000" stop="20270113050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20270113050000 +0000" stop="20270114050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
 <programme start="20270114050000 +0000" stop="20270115050000 +0000" channel="braves.games"><title>No Braves game</title></programme>
-<programme start="20270115050000 +0000" stop="20270115212326 +0000" channel="braves.games"><title>No Braves game</title></programme>
+<programme start="20270115050000 +0000" stop="20270116033928 +0000" channel="braves.games"><title>No Braves game</title></programme>
 </tv>
